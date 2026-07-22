@@ -15,7 +15,7 @@ const NavBar = () => {
 
   const webLinks = [
     { name: 'About', path: '/about' },
-    { name: 'Projects', path: '/projects' },
+    //{ name: 'Projects', path: '/projects' },
     { name: 'Open Source', path: '/open-source' }
   ];
 
@@ -49,8 +49,8 @@ const NavBar = () => {
             >
               <Image
                 className="rounded-full"
-                src="/images/icons/icon-72x72.png"
-                alt="Shafin's avatar"
+                src="/images/icons/avatar-bg-565x565.png"
+                alt="Luis Zurro's avatar"
                 draggable="false"
                 width={565}
                 height={565}
@@ -76,7 +76,7 @@ const NavBar = () => {
             <a
               target="_blank"
               aria-label="github link"
-              href="https://github.com/shahriarshafin"
+              href="https://github.com/Nyaran"
               className="cursor-pointer rounded-xl p-3 transition ease-in hover:bg-background"
             >
               <FaGithub />

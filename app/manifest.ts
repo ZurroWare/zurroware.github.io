@@ -2,9 +2,9 @@ import { BASE_URL } from '@/lib/constants';
 
 export default function manifest() {
   return {
-    name: 'Shahriar Shafin',
-    short_name: 'Shafin',
-    description: 'Shahriar Shafin protfolio website',
+    name: 'Luis Zurro',
+    short_name: 'Luis',
+    description: 'Luis Zurro portfolio website',
     theme_color: '#1A85FF',
     background_color: '#171923',
     manifest_version: 2,
@@ -13,7 +13,7 @@ export default function manifest() {
     scope: '/',
     start_url: '/',
     id: '/',
-    categories: ['Portfolio', 'Shafin'],
+    categories: ['Portfolio', 'Luis Zurro'],
     version: '3.1.0',
     orientation: 'portrait',
     lang: 'en-US',
@@ -22,63 +22,63 @@ export default function manifest() {
     prefer_related_applications: true,
     protocol_handlers: [
       {
-        protocol: 'web+Shafin',
-        name: 'Open with Shafin',
-        description: 'Handles links with the shafin protocol',
+        protocol: 'web+Nyaran',
+        name: 'Open with Nyaran',
+        description: 'Handles links with the nyaran protocol',
         url: '/?url=%s'
       }
     ],
     icons: [
       {
-        src: '/images/icons/icon-72x72.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '72x72',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-96x96.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '96x96',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-128x128.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '128x128',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-144x144.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '144x144',
         type: 'image/png',
         purpose: 'any'
       },
       {
-        src: '/images/icons/icon-152x152.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '152x152',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-192x192.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '192x192',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-384x384.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '384x384',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-512x512.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '512x512',
         type: 'image/png',
         purpose: 'maskable'
       },
       {
-        src: '/images/icons/icon-565x565.png',
+        src: '/images/icons/avatar-bg-565x565.png',
         sizes: '565x565',
         type: 'image/png'
       }
