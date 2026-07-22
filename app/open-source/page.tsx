@@ -8,7 +8,7 @@ import RepoSkeleton from '@/components/repo-skeleton';
 export const metadata = {
   title: 'Open Source',
   description:
-    'Explore Shahriar Shafin’s open source repositories, including projects he has published and contributed to on GitHub.'
+    'Explore Luis Zurro’s (Nyaran) open source repositories, including projects he has published and contributed to on GitHub.'
 };
 
 export default async function openSource() {

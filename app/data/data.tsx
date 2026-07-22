@@ -9,89 +9,83 @@ export interface SocialMediaItem {
 }
 
 export const featuredRepositories = [
-  'myportfolio',
-  'shahriarshafin',
-  'nodemcu-esp8266-fake-sign-in',
-  'face-hand-tracker'
+  'gplint',
+  'myjdownloader-card',
+  'telegram-download-daemon-ng',
+  'testlink-xmlrpc',
 ];
 
 export const companies = [
   {
-    id: 1,
-    institution: 'Wander Woman',
-    logo: '/images/companies/wander-woman.png',
-    degree: 'Software Engineer',
-    startDate: 'Sep 2024',
+    institution: 'BBVA - Global Software Development',
+    logo: '/images/companies/bbva.png',
+    degree: 'QE Software Analyst',
+    startDate: 'June 2023',
     endDate: 'Present'
   },
   {
-    id: 2,
-    institution: 'Taskeasy Technologies',
-    logo: '/images/companies/taskeasy.png',
-    degree: 'Junior Software Engineer',
-    startDate: 'Apr 2023',
-    endDate: 'Sep 2024'
+    institution: 'BBVA - Client Solutions QE',
+    logo: '/images/companies/bbva.png',
+    degree: 'Quality Enabler & Software Analyst',
+    startDate: 'March 2019',
+    endDate: 'June 2023'
   },
   {
-    id: 3,
-    institution: 'Pridesys IT Limited',
-    logo: '/images/companies/pridesys.png',
-    degree: 'Software Engineer - Intern',
-    startDate: 'Aug 2022',
-    endDate: 'Nov 2022'
-  }
-];
+    institution: 'BBVA - Client Solutions QA',
+    logo: '/images/companies/bbva.png',
+    degree: 'QA Analyst (Functional Testing)',
+    startDate: 'July 2018',
+    endDate: 'March 2019'
+  },
+  {
+    institution: 'Telefónica - 11Paths',
+    logo: '/images/companies/telefonica.png',
+    degree: 'QA Analyst',
+    startDate: 'July 2017',
+    endDate: 'July 2018'
+  },
+  {
+    institution: 'BBVA - SQA IT&CIB',
+    logo: '/images/companies/bbva.png',
+    degree: 'QA Analyst - (Non Functional Testing)',
+    startDate: 'Febrary 2013',
+    endDate: 'July 2017'
+  },
+  {
+    institution: 'Vass IT UK',
+    logo: '/images/companies/vass.png',
+    degree: 'Intern',
+    startDate: 'March 2012',
+    endDate: 'June 2012'
+  },
+].map((data, i) => ({id: i + 1, ...data}));
 
 export const institutions = [
   {
-    id: 1,
-    institution: 'University of Asia Pacific',
-    logo: '/images/institutions/uap.png',
-    degree: 'Bachelor of Science, Computer Science & Engineering (CSE)',
-    startDate: '2018',
-    endDate: '2022'
-  }
-  // {
-  // 	id: 2,
-  // 	institution: 'Cantonment Public School & College, BUSMS',
-  // 	logo: '/images/institutions/busms.png',
-  // 	degree: 'Higher Secondary Certificate, Science',
-  // 	startDate: '2016',
-  // 	endDate: '2018',
-  // },
-  // {
-  // 	id: 3,
-  // 	institution: 'Cantonment Public School & College, Saidpur',
-  // 	logo: '/images/institutions/cpscs.png',
-  // 	degree: 'Secondary School Certificate, Science',
-  // 	startDate: '2014',
-  // 	endDate: '2016',
-  // },
-];
+    institution: 'IES Alonso de Avellaneda',
+    logo: '/images/institutions/ies-alonso-avellaneda.png',
+    degree: 'CFGS: Desarrollo de Aplicaciones Informáticas',
+    startDate: 'September 2010',
+    endDate: 'June 2012'
+  },
+  {
+    institution: 'IES Luis Braille',
+    logo: '/images/institutions/ies-luis-braille.png',
+    degree: 'CFGM: Explotación de Aplicaciones Informáticas',
+    startDate: 'September 2007',
+    endDate: 'June 2009'
+  },
+].map((data, i) => ({id: i + 1, ...data}));
 
 export const socialMedia: SocialMediaItem[] = [
   {
-    id: 1,
     label: 'Github',
     icon: <FaGithub />,
-    url: 'https://github.com/shahriarshafin'
+    url: 'https://github.com/Nyaran'
   },
   {
-    id: 2,
-    label: 'Linkedin',
-    icon: <FaLinkedin />,
-    url: 'https://www.linkedin.com/in/shahriarshafin/'
-  },
-  {
-    id: 3,
-    label: 'Dribbble',
-    icon: <FaDribbble />,
-    url: 'https://dribbble.com/shahriarshafin'
-  },
-  {
-    id: 4,
-    label: 'Mail to Shafin',
+    label: 'Mail to Luis Zurro',
     icon: <FaRegEnvelope />,
-    url: 'mailto:connect.shafin@gmail.com'
+    url: 'mailto:luiszurrodecos@gmail.com'
   }
-];
+].map((data, i) => ({id: i + 1, ...data}));

@@ -23,75 +23,63 @@ export async function generateMetadata() {
     pageType: 'Portfolio',
     other: {
       'page-type': 'Portfolio',
-      copyright: 'Shahriar Shafin',
+      copyright: 'Luis Zurro',
       audience: 'Everyone',
-      'itemProp:name': 'Shahriar Shafin | Frontend Developer',
+      'itemProp:name': 'Luis Zurro | Quality Enabler | Software Developer',
       'itemProp:description':
-        'Shahriar Shafin is a web designer & front-end web developer based in Dhaka, Bangladesh',
+        'Luis Zurro is a Quality Enabler & software developer based in Madrid, Spain',
       'itemProp:image': `${BASE_URL}/opengraph-image.png`
     },
     metadataBase: new URL(BASE_URL),
 
     title: {
-      default: 'Shahriar Shafin | Frontend Developer',
-      template: '%s | Shahriar Shafin'
+      default: 'Luis Zurro | Quality Enabler | Software Developer',
+      template: '%s | Luis Zurro'
     },
     verification: {
       google: 'process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION'
     },
 
     description:
-      'Frontend developer specializing in React.js & Next.js. Building excellent software that improves lives through open source contributions and innovative web solutions',
+      'Software developer specializing in QA technologies like Selenium and Appium. Building excellent software that improves lives through open source contributions.',
 
-    applicationName: 'Shahriar Shafin',
+    applicationName: 'Luis Zurro',
 
     keywords: [
-      'shafin',
-      'shafin uap',
-      'shahriar shafin',
-      'shafin website',
-      'shafin bd',
-      'shafin portfolio',
-      'frontend developer',
-      'web developer',
-      'React.js',
-      'Next.js',
-      'TailwindCSS',
-      'Bangladesh',
+      'luis zurro',
+      'nyaran',
+      'luis zurro website',
+      'luis zurro portfolio',
+      'quality engineer',
+      'software developer',
+      'Selenium',
+      'Appium',
+      'WebdriverIO',
+      'Spain',
       'open source contributor'
     ],
-    authors: [{ name: 'Shahriar Shafin', url: BASE_URL }],
-    creator: 'Shahriar Shafin',
-    publisher: 'Shahriar Shafin',
+    authors: [{ name: 'Luis Zurro', url: BASE_URL }],
+    creator: 'Luis Zurro',
+    publisher: 'Luis Zurro',
 
     openGraph: {
-      title: 'Shahriar Shafin',
+      title: 'Luis Zurro',
       description:
-        'Frontend developer specializing in React.js & Next.js. Building excellent software that improves lives through open source contributions and innovative web solutions',
-      authors: ['Shahriar Shafin'],
+        'Software developer specializing in QA technologies like Selenium and Appium. Building excellent software that improves lives through open source contributions.',
+      authors: ['Luis Zurro'],
       url: BASE_URL,
-      siteName: 'Shahriar Shafin',
-      locale: 'en_US',
+      siteName: 'Luis Zurro',
+      locale: 'es_ES',
       type: 'website',
       images: [
         {
           url: `${BASE_URL}/opengraph-image.png`,
           width: 1200,
           height: 630,
-          alt: 'Shahriar Shafin | Frontend Developer',
+          alt: 'Luis Zurro | Quality Enabler | Software Developer',
           type: 'image/png'
         }
       ]
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: 'Shahriar Shafin',
-      description:
-        'Frontend developer specializing in React.js & Next.js. Building excellent software that improves lives through open source contributions and innovative web solutions',
-      images: [`${BASE_URL}/opengraph-image.png`],
-      creator: '@connectshafin',
-      site: '@connectshafin',
-      url: BASE_URL
     },
     icons: {
       icon: '/favicon.ico'

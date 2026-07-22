@@ -6,22 +6,22 @@ const Hero = () => {
     <section>
       <div className="flex flex-col justify-center items-center md:flex-row">
         <Avatar />
-        <div className="ml-0 md:ml-16">
+        <div className="ml-0 md:ml-24">
           <GreetingSwitcher />
 
           <h1 className="text-2xl font-normal leading-10">
             <span className="block">
               I am{' '}
               <span className="font-bold tracking-widest cursor-default animate-up bg-linear-to-r from-secondary to-secondary">
-                Shahriar Shafin
+                Luis Zurro
               </span>
-              , a web developer
+              , a Software Developer
             </span>
-            from Bangladesh who focuses on frontend technologies & collaborates to open source
-            projects.
+            from Spain who focuses on QA technologies & collaborates to open source projects.
             <span className="block mt-5">
-              I am passionate about building excellent software that improves the lives of those
-              around me.
+              I did my first IT steps when I was around 10, trying to fix the computer after installing Windows ME
+              (so I learned a lot of MS-DOS) and a couple of years later I started to learn about programming and since
+              then I have always been surrounded by computers and 1s and 0s.
             </span>
           </h1>
         </div>
