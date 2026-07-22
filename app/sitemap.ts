@@ -1,5 +1,7 @@
 import { BASE_URL } from '@/lib/constants';
 
+export const dynamic = 'force-static';
+
 export default async function sitemap() {
   const routes = ['', '/about', '/projects', '/open-source'].map((route) => ({
     url: `${BASE_URL}${route}`,
